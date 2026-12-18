@@ -1,0 +1,86 @@
+{
+  "name": "v2 数字图表盘示例",
+  "version": "1.0.0",
+  "schema": 2,
+  "layout": "free",
+  "backgroundImage": "bg.png",
+  "backgroundOpacity": 100,
+  "backgroundColor": "#100a1a",
+  "elements": [
+    {
+      "id": "clock",
+      "type": "time",
+      "render": "images",
+      "format": "HH:mm",
+      "x": 12,
+      "y": 8,
+      "w": 76,
+      "h": 18,
+      "digitImages": {
+        "0": "digits/0.png",
+        "1": "digits/1.png",
+        "2": "digits/2.png",
+        "3": "digits/3.png",
+        "4": "digits/4.png",
+        "5": "digits/5.png",
+        "6": "digits/6.png",
+        "7": "digits/7.png",
+        "8": "digits/8.png",
+        "9": "digits/9.png",
+        ":": "digits/colon.png"
+      }
+    },
+    {
+      "id": "date",
+      "type": "date",
+      "format": "MM月DD日",
+      "x": 20,
+      "y": 30,
+      "w": 60,
+      "h": 10,
+      "color": "#b9a6d9",
+      "fontSize": 34,
+      "align": "center",
+      "bold": false
+    },
+    {
+      "id": "countdown",
+      "type": "countdown",
+      "x": 15,
+      "y": 48,
+      "w": 70,
+      "h": 24,
+      "color": "#ffffff",
+      "fontSize": 110,
+      "align": "center",
+      "bold": true,
+      "opacity": 100
+    },
+    {
+      "id": "course",
+      "type": "course",
+      "x": 10,
+      "y": 76,
+      "w": 80,
+      "h": 10,
+      "color": "#a78bfa",
+      "fontSize": 30,
+      "align": "center",
+      "bold": false,
+      "opacity": 100
+    },
+    {
+      "id": "deco",
+      "type": "image",
+      "src": "deco.png",
+      "x": 4,
+      "y": 90,
+      "w": 20,
+      "h": 6,
+      "align": "center",
+      "fontSize": 40,
+      "bold": false,
+      "opacity": 100
+    }
+  ]
+}
